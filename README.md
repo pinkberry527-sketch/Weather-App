@@ -1,3 +1,4 @@
+HEAD
 # 🌦️ Weather App
 
 A modern and interactive Weather Application built using HTML, CSS, and JavaScript that fetches real-time weather data from an API.
@@ -71,3 +72,6 @@ This project was built to practice working with APIs, handling asynchronous Java
 ## 👩‍💻 Author
 
 Ruth – Frontend Developer 🚀
+# Weather-App
+A modern and interactive Weather Application built using HTML, CSS, and JavaScript that fetches real-time weather data from an API.
+ 70bd48153646b664df2c7ed6bdd731e12720edee
